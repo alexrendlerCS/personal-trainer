@@ -24,7 +24,7 @@ export default function Footer() {
                 <span className="sr-only">Instagram</span>
               </Link>
               <Link
-                href="mailto:haley@coachkilday.com"
+                href="mailto:support@coachkilday.com"
                 className="text-gray-400 hover:text-red-500 transition-colors"
               >
                 <svg
@@ -110,10 +110,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="mailto:haley@coachkilday.com"
+                  href="mailto:support@coachkilday.com"
                   className="text-gray-400 hover:text-white text-sm transition-colors"
                 >
-                  haley@coachkilday.com
+                  support@coachkilday.com
                 </Link>
               </li>
               <li>

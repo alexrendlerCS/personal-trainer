@@ -207,7 +207,7 @@ export default function PrivacyPolicy() {
                 </li>
               </ul>
               <p className="text-muted-foreground mb-4">
-                To exercise these rights, contact us at haley@coachkilday.com.
+                To exercise these rights, contact us at support@coachkilday.com.
               </p>
             </section>
 
@@ -241,7 +241,7 @@ export default function PrivacyPolicy() {
               <p className="text-muted-foreground">
                 Coach Kilday LLC
                 <br />
-                haley@coachkilday.com
+                support@coachkilday.com
               </p>
             </section>
           </CardContent>

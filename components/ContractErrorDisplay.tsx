@@ -172,8 +172,8 @@ export function ContractErrorDisplay({
         <div className="pt-2 border-t border-red-200">
           <p className="text-xs text-red-600">
             <strong>Need help?</strong> Contact support at{" "}
-            <a href="mailto:haley@coachkilday.com" className="underline">
-              haley@coachkilday.com
+            <a href="mailto:support@coachkilday.com" className="underline">
+              support@coachkilday.com
             </a>{" "}
             or call{" "}
             <a href="tel:+17204413308" className="underline">

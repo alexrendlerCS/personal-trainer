@@ -240,7 +240,7 @@ export default function AppPage() {
                 App support &amp; feedback
               </h2>
               <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-gray-600 dark:text-gray-300">
-                Need help, found a bug, or have an idea? Let me know!
+                Need help, found a bug, or have an idea? Let us know!
               </p>
             </div>
 

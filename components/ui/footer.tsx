@@ -19,7 +19,7 @@ export function Footer() {
               <span className="text-base font-medium">Follow on Instagram</span>
             </Link>
             <Link
-              href="mailto:haley@coachkilday.com"
+              href="mailto:support@coachkilday.com"
               className="flex items-center justify-center gap-3 px-4 py-3 rounded-xl bg-blue-500 hover:bg-blue-600 text-white transition-all duration-300 shadow-lg text-center"
             >
               <svg className="h-5 w-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -84,7 +84,7 @@ export function Footer() {
               <span className="text-sm font-medium">Follow on Instagram</span>
             </Link>
             <Link
-              href="mailto:haley@coachkilday.com"
+              href="mailto:support@coachkilday.com"
               className="flex items-center gap-2 px-3 py-2 lg:px-4 lg:py-2 rounded-lg bg-blue-500 hover:bg-blue-600 text-white transition-all duration-300 hover:scale-105 shadow-lg whitespace-nowrap"
             >
               <svg className="h-4 w-4 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
